@@ -1,1 +1,2 @@
-Welcome to the Mosaicer wiki!
+Hello Mosaicer
+This is Mosaicer Wiki!
