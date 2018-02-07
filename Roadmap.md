@@ -7,4 +7,3 @@ This is future of Mosaicer
 ## Better UX
 - Extract faces from images & videos ([#14](https://github.com/seongahjo/Mosaicer/issues/14))
 - Upload one's smartphone Album
-- One touch mosaic
