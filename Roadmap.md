@@ -5,5 +5,5 @@ This is future of Mosaicer
 - Apply OpenCV GPU Module
 
 ## Better UX
-- Extract faces from images & videos ([#14](https://github.com/seongahjo/Mosaicer/issues/14))
+- Extract faces from images ([#14](https://github.com/seongahjo/Mosaicer/issues/14))
 - Upload one's smartphone Album
