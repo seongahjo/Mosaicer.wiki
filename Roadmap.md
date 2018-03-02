@@ -1,9 +1,13 @@
 This is future of Mosaicer
 > If anyone has some opinions to tell us, please feel free to open an issue
 
-## Better Performance
-- Apply OpenCV GPU Module
-
 ## Better UX
-- Extract faces from images ([#14](https://github.com/seongahjo/Mosaicer/issues/14))
-- Upload one's smartphone Album
++ Support Album upload
+
+## Better UI
++ Make Cloud Service like Pinterest
+
+## Better Feedback Algorithm
+Faster & More Accurate
+
+
