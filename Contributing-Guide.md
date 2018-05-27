@@ -13,7 +13,7 @@ The rules will be published soon
 2. Add your code and test it
 3. Ensure the test suite passes
 4. Make sure your code lints
-
+5. you should follow our commit message style
 Please send your pull request to `dev` branch
 
 ## License
